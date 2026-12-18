@@ -1,6 +1,4 @@
-# Concept2Code: Trustworthy AI Agents
-
-### From Evaluation Integrity to Verified Oversight
+# Concept2Code: Trustworthy AI Agents - From Evaluation Integrity to Verified Oversight
 
 **A research-driven technical tutorial connecting mathematical foundations, contemporary AI safety research and executable code.**
 
