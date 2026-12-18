@@ -1,4 +1,4 @@
-# Concept2Code: Can We Trust AI Agents?
+# Concept2Code: Trustworthy AI Agents
 
 ### From Evaluation Integrity to Verified Oversight
 
