@@ -4,7 +4,8 @@
 
 **A research-driven technical tutorial connecting mathematical foundations, contemporary AI safety research and executable code.**
 
-NOTE: Resource availability: This repository serves as the official tutorial resource hub. The comprehensive presentation, study guide, executable notebooks and supporting materials will be released following tutorial acceptance, subject to final validation and applicable redistribution permissions.
+> [!NOTE]
+> **Resource availability:** This repository serves as the official tutorial resource hub. The comprehensive presentation, study guide, executable notebooks and supporting materials will be released following tutorial acceptance, subject to final validation and applicable redistribution permissions.
 
 ## Overview
 
